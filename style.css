@@ -18,7 +18,7 @@ html { scroll-behavior: smooth; }
 body {
   cursor: none; /* replaced by football emoji cursor */
   font-family: 'IBM Plex Mono', 'Arial Black', Arial, sans-serif;
-  background: white;       /* out-of-bounds color */
+  background: #0D1B2A;     /* out-of-bounds color */
   padding: clamp(140px, 20vw, 280px) 0 2rem; /* top: clears top goalpost; bottom: just breathing room */
   min-height: 100vh;
   overflow-x: hidden;
@@ -80,8 +80,8 @@ body {
   z-index: 1;
 }
 
-.endzone-top    { border-bottom: 5px solid white; }
-.endzone-bottom { border-top:    5px solid white; }
+.endzone-top    { border-top: 5px solid white; border-bottom: 5px solid white; }
+.endzone-bottom { border-top: 5px solid white; border-bottom: 5px solid white; }
 
 .endzone-bottom .endzone-text {
   transform: rotate(180deg);
